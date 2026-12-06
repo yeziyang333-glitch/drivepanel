@@ -4,12 +4,16 @@
 
 ## 下載
 
-- **最新版（3.0.1）**：[DrivePanel-latest.apk](https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanel-latest.apk)
+- **最新版（3.0.2）**：[DrivePanel-latest.apk](https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanel-latest.apk)
 - 歷史版本：`apk/` 資料夾
 
 已安裝 2.5 以上的版本會自動檢查更新（設定 → 關於 → 檢查更新）。
 
 ## 更新紀錄
+
+### 3.0.2
+- 修正藍牙耳機短暫斷線重連時打擾導航與通話的問題（90 秒內重連不動作、不自動切畫面、通話中不發通知、通知改靜音）
+- 新增診斷紀錄（設定 → 診斷紀錄）
 
 ### 3.0.1
 - 藍牙耳機連上時跳出「騎車模式已開啟」通知，點一下打開面板（Android 不允許背景直接開畫面）
