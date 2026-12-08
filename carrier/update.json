@@ -1,6 +1,6 @@
 {
-  "version": "1.1",
-  "versionCode": 2,
-  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/carrier/apk/LockCarrier-v1.1.apk",
-  "notes": "卡包：可放多張卡（載具、會員條碼、QR Code、開啟 LINE Pay 等 App），鎖定畫面上左右滑切換；可從截圖辨識條碼；通知可選只在鎖定畫面或只在通知欄顯示"
+  "version": "1.2",
+  "versionCode": 3,
+  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/carrier/apk/LockCarrier-v1.2.apk",
+  "notes": "鎖定畫面桌布：照片可以在預覽上拖曳調整位置、兩指縮放，也可以一鍵重設"
 }
