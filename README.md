@@ -4,12 +4,19 @@
 
 ## 下載
 
-- **最新版（3.0.2）**：[DrivePanel-latest.apk](https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanel-latest.apk)
+兩個版本可以同時安裝，功能相同，差別只在要不要當手機桌面：
+
+- **DrivePanel（Panel 版，3.1）**：一般 App，不當桌面。[DrivePanel-latest.apk](https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanel-latest.apk)
+- **DrivePanelLauncher（Launcher 版，3.1）**：多了騎車模式（當桌面）、快速設定開關、藍牙耳機自動切換。[DrivePanelLauncher-latest.apk](https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanelLauncher-latest.apk)
 - 歷史版本：`apk/` 資料夾
 
-已安裝 2.5 以上的版本會自動檢查更新（設定 → 關於 → 檢查更新）。
+安裝後會自動檢查更新（設定 → 關於 → 檢查更新）。
 
 ## 更新紀錄
+
+### 3.1
+- 分成兩個 App：DrivePanel（Panel 版，不當桌面）與 DrivePanelLauncher（Launcher 版，有騎車模式）
+- 原本的「行車面板」更新後就是 DrivePanel，不再當桌面；要騎車模式請另外安裝 DrivePanelLauncher
 
 ### 3.0.2
 - 修正藍牙耳機短暫斷線重連時打擾導航與通話的問題（90 秒內重連不動作、不自動切畫面、通話中不發通知、通知改靜音）

@@ -1,0 +1,7 @@
+{
+  "version": "3.1",
+  "versionCode": 24,
+  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanelLauncher-v3.1.apk",
+  "page": "https://github.com/yeziyang333-glitch/drivepanel",
+  "notes": "• DrivePanelLauncher 第一版：包含騎車模式（當桌面）、快速設定開關、藍牙耳機自動切換，以及面板全部功能"
+}

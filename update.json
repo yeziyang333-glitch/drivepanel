@@ -1,7 +1,7 @@
 {
-  "version": "3.0.2",
-  "versionCode": 23,
-  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanel-v3.0.2.apk",
+  "version": "3.1",
+  "versionCode": 24,
+  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanel-v3.1.apk",
   "page": "https://github.com/yeziyang333-glitch/drivepanel",
-  "notes": "• 修正：騎車時藍牙耳機短暫斷線再連上，會把面板蓋到地圖上、跳出有聲音的通知，可能干擾導航和 LINE 通話。現在斷線 90 秒內重連不會有任何動作\n• 耳機連上時不再自動切換畫面，只切成騎車模式（下次按 Home 就是面板）；通話中不發通知\n• 「騎車模式已開啟」通知改為靜音、不震動\n• 新增診斷紀錄：設定 → 診斷紀錄，可標記出問題的時間並匯出紀錄回報"
+  "notes": "• 分成兩個 App：這個是 DrivePanel（Panel 版），不再當手機桌面，沒有騎車模式\n• 主頁、天氣、歌詞、浮動歌詞、待播清單、檢查更新、診斷紀錄都保留\n• 想繼續用騎車模式（當桌面、快速設定、藍牙切換），請另外安裝 DrivePanelLauncher\n• 更新後系統的預設桌面會回到原本的桌面"
 }
