@@ -1,6 +1,6 @@
 {
-  "version": "1.1",
-  "versionCode": 4,
-  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/alarm/apk/ChainAlarm-v1.1.apk",
-  "notes": "響鈴前通知：提前在通知欄顯示，提早起來可按「略過這次」或「今天這組都不響」，不用開 App（設定裡可調提前多久）；「鬧鐘響鈴」橫幅沒開時主頁會提醒"
+  "version": "1.2",
+  "versionCode": 5,
+  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/alarm/apk/ChainAlarm-v1.2.apk",
+  "notes": "複製鬧鐘（長按或編輯頁）；一次選取多組刪除，可一鍵選已結束的；新增單次鬧鐘時詢問響完是否自動刪除"
 }
