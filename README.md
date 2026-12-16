@@ -6,13 +6,16 @@
 
 兩個版本可以同時安裝，功能相同，差別只在要不要當手機桌面：
 
-- **DrivePanel（Panel 版，3.2.3）**：一般 App，不當桌面。[DrivePanel-latest.apk](https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanel-latest.apk)
-- **DrivePanelLauncher（Launcher 版，3.2.3）**：多了騎車模式（當桌面）、快速設定開關、藍牙耳機自動切換。[DrivePanelLauncher-latest.apk](https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanelLauncher-latest.apk)
+- **DrivePanel（Panel 版，3.2.4）**：一般 App，不當桌面。[DrivePanel-latest.apk](https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanel-latest.apk)
+- **DrivePanelLauncher（Launcher 版，3.2.4）**：多了騎車模式（當桌面）、快速設定開關、藍牙耳機自動切換。[DrivePanelLauncher-latest.apk](https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanelLauncher-latest.apk)
 - 歷史版本：`apk/` 資料夾
 
 每次打開 App 都會自動檢查更新（也可以到 設定 → 關於 → 檢查更新）。
 
 ## 更新紀錄
+
+### 3.2.4
+- 測試版本：功能與 3.2.3 相同
 
 ### 3.2.3
 - 修正 Launcher 版「LAUNCHER」標籤被擠成兩行，改放在日期上方
