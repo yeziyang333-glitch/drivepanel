@@ -1,7 +1,7 @@
 {
-  "version": "3.1",
-  "versionCode": 24,
-  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanel-v3.1.apk",
+  "version": "3.2",
+  "versionCode": 25,
+  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanel-v3.2.apk",
   "page": "https://github.com/yeziyang333-glitch/drivepanel",
-  "notes": "• 分成兩個 App：這個是 DrivePanel（Panel 版），不再當手機桌面，沒有騎車模式\n• 主頁、天氣、歌詞、浮動歌詞、待播清單、檢查更新、診斷紀錄都保留\n• 想繼續用騎車模式（當桌面、快速設定、藍牙切換），請另外安裝 DrivePanelLauncher\n• 更新後系統的預設桌面會回到原本的桌面"
+  "notes": "• 每次打開 App 就自動檢查更新，有新版本會直接問你要不要立即更新（原本一天只檢查一次）"
 }

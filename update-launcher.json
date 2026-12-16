@@ -1,7 +1,7 @@
 {
-  "version": "3.1",
-  "versionCode": 24,
-  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanelLauncher-v3.1.apk",
+  "version": "3.2",
+  "versionCode": 25,
+  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanelLauncher-v3.2.apk",
   "page": "https://github.com/yeziyang333-glitch/drivepanel",
-  "notes": "• DrivePanelLauncher 第一版：包含騎車模式（當桌面）、快速設定開關、藍牙耳機自動切換，以及面板全部功能"
+  "notes": "• 每次打開 App 就自動檢查更新，有新版本會直接問你要不要立即更新（原本一天只檢查一次）\n• 當桌面一直開著時，每隔 6 小時回到面板也會再檢查一次"
 }
