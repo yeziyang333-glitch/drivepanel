@@ -1,7 +1,7 @@
 {
-  "version": "3.3.2",
-  "versionCode": 32,
-  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanel-v3.3.2.apk",
+  "version": "3.3.3",
+  "versionCode": 33,
+  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanel-v3.3.3.apk",
   "page": "https://github.com/yeziyang333-glitch/drivepanel",
-  "notes": "• 測試：這次應該由 App 直接安裝，不用按「繼續安裝」\n• 檢查更新改問 GitHub API，發布後馬上看得到新版本（從下一版起生效）"
+  "notes": "• 補上免確認更新需要的系統權限（這次還會問一次，下一版起才會生效）"
 }
