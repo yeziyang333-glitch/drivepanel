@@ -1,7 +1,7 @@
 {
-  "version": "3.2.1",
-  "versionCode": 26,
-  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanel-v3.2.1.apk",
+  "version": "3.2.2",
+  "versionCode": 27,
+  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanel-v3.2.2.apk",
   "page": "https://github.com/yeziyang333-glitch/drivepanel",
-  "notes": "• 測試版本：功能與 3.2 相同，用來測試打開 App 時的自動更新提示"
+  "notes": "• 更新視窗、設定頁會寫出是哪個 App（DrivePanel／DrivePanelLauncher）"
 }
