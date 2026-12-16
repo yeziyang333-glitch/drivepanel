@@ -1,7 +1,7 @@
 {
-  "version": "3.2",
-  "versionCode": 25,
-  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanelLauncher-v3.2.apk",
+  "version": "3.2.1",
+  "versionCode": 26,
+  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanelLauncher-v3.2.1.apk",
   "page": "https://github.com/yeziyang333-glitch/drivepanel",
-  "notes": "• 每次打開 App 就自動檢查更新，有新版本會直接問你要不要立即更新（原本一天只檢查一次）\n• 當桌面一直開著時，每隔 6 小時回到面板也會再檢查一次"
+  "notes": "• 測試版本：功能與 3.2 相同，用來測試打開 App 時的自動更新提示"
 }
