@@ -1,7 +1,7 @@
 {
-  "version": "3.3",
-  "versionCode": 30,
-  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanelLauncher-v3.3.apk",
+  "version": "3.3.1",
+  "versionCode": 31,
+  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanelLauncher-v3.3.1.apk",
   "page": "https://github.com/yeziyang333-glitch/drivepanel",
-  "notes": "• 更新改由 App 自己安裝：之後的更新有機會不用再按「繼續安裝」（要從 3.3 再更新一次才看得出效果）"
+  "notes": "• 測試版本：第一次由 App 自己安裝更新（這次可能還會問一次）\n• 裝完 App 會自動關閉，再打開即可"
 }
