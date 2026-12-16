@@ -1,7 +1,7 @@
 {
-  "version": "3.2.4",
-  "versionCode": 29,
-  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanel-v3.2.4.apk",
+  "version": "3.3",
+  "versionCode": 30,
+  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanel-v3.3.apk",
   "page": "https://github.com/yeziyang333-glitch/drivepanel",
-  "notes": "• 測試版本：功能與 3.2.3 相同，用來測試關閉 Play 安全防護掃描後的安裝流程"
+  "notes": "• 更新改由 App 自己安裝：之後的更新有機會不用再按「繼續安裝」（要從 3.3 再更新一次才看得出效果）"
 }
