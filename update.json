@@ -1,7 +1,7 @@
 {
-  "version": "3.2.2",
-  "versionCode": 27,
-  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanel-v3.2.2.apk",
+  "version": "3.2.3",
+  "versionCode": 28,
+  "apk": "https://raw.githubusercontent.com/yeziyang333-glitch/drivepanel/main/apk/DrivePanel-v3.2.3.apk",
   "page": "https://github.com/yeziyang333-glitch/drivepanel",
-  "notes": "• 更新視窗、設定頁會寫出是哪個 App（DrivePanel／DrivePanelLauncher）"
+  "notes": "• 修正 Launcher 版主頁「LAUNCHER」標籤被擠成兩行，改放在日期上方\n• 更新視窗、設定頁會寫出是哪個 App（3.2.2 起）"
 }
